@@ -1,0 +1,683 @@
+/* 4WP Health admin — aligned with 4WP Drive / Weather shell */
+
+.forwp-health-admin-shell {
+	max-width: 1100px;
+}
+
+.forwp-health-admin-shell h1.forwp-health-admin-heading {
+	align-items: center;
+	display: flex;
+	font-size: 1.6rem;
+	font-weight: 600;
+	gap: 10px;
+	margin-bottom: 0.25rem;
+}
+
+.forwp-health-admin-shell .forwp-health-admin-heading__icon {
+	align-items: center;
+	display: inline-flex;
+	flex-shrink: 0;
+	line-height: 0;
+}
+
+.forwp-health-status--global.forwp-health-status--visible {
+	background: #f0faf5;
+	border-left: 4px solid #2ea87a;
+	margin: 12px 0 16px;
+	padding: 10px 14px;
+}
+
+.forwp-health-status--global.forwp-health-status--visible.is-error {
+	background: #fcf0f1;
+	border-left-color: #d63638;
+}
+
+.forwp-health-admin-app {
+	background: #fff;
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+	overflow: hidden;
+}
+
+.forwp-health-admin-app .forwp-health-tab-panel .components-tab-panel__tabs {
+	align-items: stretch;
+	background: #fafafa;
+	border-bottom: 1px solid #e0e0e0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.forwp-health-admin-app .forwp-health-tab-panel .components-tab-panel__tabs .forwp-health-tab {
+	border: 1px solid transparent;
+	border-bottom: none;
+	border-radius: 0;
+	box-shadow: none;
+	font-weight: 500;
+	height: auto;
+	margin: 0 !important;
+	min-height: 0;
+	padding: 10px 14px;
+}
+
+.forwp-health-admin-app .forwp-health-tab-panel .components-tab-panel__tabs .forwp-health-tab.is-active {
+	background: #fff;
+	border-color: #e0e0e0 #e0e0e0 #fff;
+	margin-bottom: -1px !important;
+	position: relative;
+	z-index: 1;
+}
+
+.forwp-health-admin-app .forwp-health-tab-panel .components-tab-panel__tab-content {
+	padding: 18px 20px;
+}
+
+.forwp-health-admin-section-title {
+	font-size: 1.05rem;
+	font-weight: 600;
+	margin: 0 0 8px;
+}
+
+.forwp-health-admin-muted {
+	color: #646970;
+	font-size: 13px;
+	line-height: 1.5;
+	margin: 0 0 16px;
+	max-width: 72ch;
+}
+
+.forwp-health-intro-card {
+	background: #fafafa;
+	border: 1px dashed #c3c4c7;
+	border-radius: 8px;
+	margin-bottom: 16px;
+	padding: 16px 20px;
+}
+
+.forwp-health-intro-card__title {
+	font-size: 1.1rem;
+	font-weight: 600;
+	margin: 0 0 12px;
+}
+
+.forwp-health-intro-card__text {
+	color: #2c3338;
+	font-size: 14px;
+	line-height: 1.55;
+	margin: 0 0 12px;
+	max-width: 72ch;
+}
+
+.forwp-health-intro-card__cta {
+	color: #1d2327;
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0;
+	max-width: 72ch;
+}
+
+.forwp-health-setup-hint {
+	display: block;
+	margin: 0 0 20px;
+	max-width: none;
+	padding: 12px 16px;
+}
+
+.forwp-health-setup-steps__title {
+	margin: 0 0 8px;
+}
+
+.forwp-health-steps {
+	margin: 0 0 8px 1.2em;
+}
+
+.forwp-health-steps li {
+	line-height: 1.55;
+	margin-bottom: 8px;
+}
+
+.forwp-health-redirect-uri {
+	display: inline-block;
+	margin: 6px 8px 6px 0;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+	padding: 4px 8px;
+	word-break: break-all;
+}
+
+.forwp-health-google-layout {
+	margin-bottom: 20px;
+}
+
+.forwp-health-admin-panel--embedded {
+	background: #fcfcfc;
+	border: 1px solid #e8e8e8;
+	border-radius: 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 18px 20px 22px;
+}
+
+.forwp-health-google-row--two {
+	display: grid;
+	gap: 22px;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+@media (max-width: 782px) {
+	.forwp-health-google-row--two {
+		grid-template-columns: 1fr;
+	}
+}
+
+.forwp-health-panel--nested {
+	background: #fff;
+	border: 1px solid #ececec;
+	border-radius: 8px;
+	padding: 16px 18px;
+}
+
+.forwp-health-panel--nested h2 {
+	font-size: 14px;
+	margin: 0 0 8px;
+}
+
+.forwp-health-inline-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0 0;
+}
+
+.forwp-health-connection-line {
+	font-weight: 500;
+	margin: 8px 0 0;
+}
+
+.forwp-health-notice-inline {
+	color: #646970;
+	font-size: 13px;
+}
+
+.forwp-health-provider-grid {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	margin-top: 8px;
+}
+
+.forwp-health-provider-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 14px 16px;
+}
+
+.forwp-health-provider-card.is-planned {
+	opacity: 0.75;
+}
+
+.forwp-health-provider-card h4 {
+	font-size: 14px;
+	margin: 0 0 8px;
+}
+
+.forwp-health-provider-card p {
+	color: #646970;
+	font-size: 13px;
+	line-height: 1.45;
+	margin: 0;
+}
+
+.forwp-health-badge {
+	background: #edf2f7;
+	border-radius: 999px;
+	color: #334155;
+	display: inline-block;
+	font-size: 10px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	margin-left: 6px;
+	padding: 2px 8px;
+	text-transform: uppercase;
+	vertical-align: middle;
+}
+
+.forwp-health-badge.is-live {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.forwp-health-badge.is-connected {
+	background: #dbeafe;
+	color: #1e40af;
+}
+
+.forwp-health-accordion__item {
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	margin-bottom: 12px;
+}
+
+.forwp-health-accordion__summary {
+	cursor: pointer;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: space-between;
+	padding: 12px 16px;
+}
+
+.forwp-health-accordion__title {
+	font-weight: 600;
+}
+
+.forwp-health-accordion__hint {
+	color: #646970;
+	font-size: 12px;
+}
+
+.forwp-health-accordion__panel {
+	border-top: 1px solid #ececec;
+	padding: 12px 16px 16px;
+}
+
+.forwp-health-docs-list {
+	line-height: 1.55;
+	margin: 0;
+	padding-left: 1.2em;
+}
+
+.forwp-health-docs-list li {
+	margin-bottom: 8px;
+}
+
+.forwp-health-registry-title {
+	margin-top: 8px;
+}
+
+.forwp-health-help code {
+	font-size: 12px;
+}
+
+.forwp-health-panel--compact h2 {
+	font-size: 13px;
+}
+
+.forwp-health-dev-redirect-panel.is-inactive {
+	opacity: 0.85;
+}
+
+.forwp-health-oauth-inline {
+	align-items: flex-start;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+.forwp-health-oauth-inline input.large-text {
+	flex: 1 1 280px;
+	margin: 0;
+	max-width: 100%;
+}
+
+.forwp-health-oauth-inline__btns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.forwp-health-sync-panel {
+	margin-top: 16px;
+}
+
+.forwp-health-data-panel {
+	margin-top: 0;
+}
+
+.forwp-health-metrics-wrap {
+	margin-top: 12px;
+	overflow-x: auto;
+}
+
+.forwp-health-metrics-table {
+	margin-top: 8px;
+}
+
+.forwp-health-dev-redirect-locked {
+	color: #646970;
+	font-style: italic;
+}
+
+/* Dashboard */
+
+.forwp-health-dashboard-wrap {
+	max-width: 1200px;
+}
+
+.forwp-health-dashboard-app {
+	background: #fff;
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+	padding: 18px 20px 24px;
+}
+
+.forwp-health-dashboard-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px 24px;
+	margin-bottom: 20px;
+}
+
+.forwp-health-dashboard-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	min-width: 200px;
+}
+
+.forwp-health-dashboard-label {
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #646970;
+}
+
+.forwp-health-dashboard-select {
+	max-width: 320px;
+}
+
+.forwp-health-dashboard-empty {
+	background: #fafafa;
+	border: 1px dashed #c3c4c7;
+	border-radius: 8px;
+	padding: 24px;
+	text-align: center;
+}
+
+.forwp-health-dashboard-grid {
+	display: grid;
+	gap: 16px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+	.forwp-health-dashboard-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.forwp-health-chart-card {
+	background: #fcfcfc;
+	border: 1px solid #ececec;
+	border-radius: 8px;
+	padding: 16px 18px 18px;
+}
+
+.forwp-health-chart-card--wide {
+	grid-column: 1 / -1;
+}
+
+.forwp-health-chart-card__title {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0 0 12px;
+}
+
+.forwp-health-dashboard-controls {
+	align-items: flex-end;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 16px;
+	justify-content: space-between;
+}
+
+.forwp-health-dashboard-controls__fields {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.forwp-health-dashboard-controls__fields .forwp-health-widgets-root {
+	margin: 0;
+}
+
+.forwp-health-dashboard-controls__sync {
+	flex: 0 0 auto;
+	margin-left: auto;
+}
+
+.forwp-health-chart-card__kicker {
+	color: #646970;
+	font-size: 12px;
+	font-weight: 600;
+	margin: 0 0 8px;
+	text-transform: uppercase;
+}
+
+.forwp-health-steps-layout {
+	align-items: flex-start;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px 20px;
+}
+
+.forwp-health-steps-week {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 12px;
+}
+
+.forwp-health-steps-day {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	width: 64px;
+}
+
+.forwp-health-steps-day__label {
+	color: #646970;
+	font-size: 10px;
+}
+
+.forwp-health-steps-day__value {
+	font-size: 11px;
+	font-weight: 600;
+}
+
+.forwp-health-ring__wrap {
+	position: relative;
+	width: var(--ring-size, 120px);
+	height: var(--ring-size, 120px);
+}
+
+.forwp-health-ring__svg {
+	display: block;
+}
+
+.forwp-health-ring__track {
+	stroke: #e8e8e8;
+}
+
+.forwp-health-ring__progress {
+	stroke-linecap: round;
+	transition: stroke-dashoffset 0.35s ease;
+}
+
+.forwp-health-ring__center {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	inset: 0;
+	justify-content: center;
+	position: absolute;
+	text-align: center;
+}
+
+.forwp-health-ring__value {
+	font-size: 1.25rem;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.forwp-health-ring--hero .forwp-health-ring__value {
+	font-size: 1.5rem;
+}
+
+.forwp-health-ring__sub {
+	color: #646970;
+	font-size: 11px;
+	line-height: 1.2;
+	max-width: 90px;
+}
+
+.forwp-health-steps-day .forwp-health-ring__center {
+	display: none;
+}
+
+.forwp-health-bar-chart__summary {
+	color: #646970;
+	display: flex;
+	flex-wrap: wrap;
+	font-size: 12px;
+	gap: 8px 12px;
+	justify-content: space-between;
+	margin-bottom: 12px;
+}
+
+.forwp-health-bar-chart__bars {
+	align-items: flex-end;
+	display: flex;
+	gap: 6px;
+	height: 140px;
+}
+
+.forwp-health-bar-chart__col {
+	align-items: center;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 4px;
+	height: 100%;
+	justify-content: flex-end;
+	min-width: 0;
+}
+
+.forwp-health-bar-chart__bar {
+	background: linear-gradient(180deg, #5eead4 0%, #2ea87a 100%);
+	border-radius: 4px 4px 2px 2px;
+	min-height: 2px;
+	width: 100%;
+}
+
+.forwp-health-bar-chart__col.is-goal-met .forwp-health-bar-chart__bar {
+	background: linear-gradient(180deg, #93c5fd 0%, #2563eb 100%);
+}
+
+.forwp-health-bar-chart--hours .forwp-health-bar-chart__bars {
+	gap: 4px;
+	overflow-x: auto;
+	padding-bottom: 4px;
+}
+
+.forwp-health-bar-chart--hours .forwp-health-bar-chart__col {
+	flex: 0 0 28px;
+	min-width: 28px;
+}
+
+.forwp-health-bar-chart--hours .forwp-health-bar-chart__date {
+	font-size: 9px;
+}
+
+.forwp-health-bar-chart__date {
+	color: #646970;
+	flex-shrink: 0;
+	font-size: 10px;
+}
+
+.forwp-health-bar-chart--rows .forwp-health-bar-chart__list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	max-height: 320px;
+	overflow-y: auto;
+	padding-right: 2px;
+}
+
+.forwp-health-bar-chart__row {
+	align-items: center;
+	display: grid;
+	gap: 8px;
+	grid-template-columns: 44px minmax(0, 1fr) auto;
+}
+
+.forwp-health-bar-chart__track {
+	background: #f0f0f1;
+	border-radius: 4px;
+	height: 18px;
+	overflow: hidden;
+}
+
+.forwp-health-bar-chart__bar-h {
+	background: linear-gradient(90deg, #5eead4 0%, #2ea87a 100%);
+	border-radius: 4px;
+	height: 100%;
+	min-width: 2px;
+}
+
+.forwp-health-bar-chart__row.is-goal-met .forwp-health-bar-chart__bar-h {
+	background: linear-gradient(90deg, #93c5fd 0%, #2563eb 100%);
+}
+
+.forwp-health-bar-chart__value {
+	color: #1d2327;
+	font-size: 11px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.forwp-health-exercise-layout {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px 20px;
+}
+
+.forwp-health-exercise-dots {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.forwp-health-exercise-dot {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	width: 44px;
+}
+
+.forwp-health-exercise-dot__inner {
+	background: #ececec;
+	border-radius: 50%;
+	height: 28px;
+	width: 28px;
+}
+
+.forwp-health-exercise-dot.is-active .forwp-health-exercise-dot__inner {
+	background: #2563eb;
+	box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.forwp-health-exercise-dot__date {
+	color: #646970;
+	font-size: 10px;
+}

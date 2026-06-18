@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "forwp/health-exercise-days",
+	"version": "1.0.0",
+	"title": "Health Exercise Days",
+	"category": "widgets",
+	"icon": "calendar",
+	"description": "Exercise days vs goal — 4WP Health.",
+	"keywords": [ "health", "exercise", "activity" ],
+	"textdomain": "4wp-health",
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"attributes": {
+		"days": { "type": "number", "default": 7 },
+		"userId": { "type": "number", "default": 0 }
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

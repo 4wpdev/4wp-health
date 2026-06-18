@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "forwp/health-customer-picker",
+	"version": "1.0.0",
+	"title": "Health Customer Picker",
+	"category": "widgets",
+	"icon": "admin-users",
+	"description": "Select customer and period for 4WP Health charts on this page.",
+	"keywords": [ "health", "customer", "trainer" ],
+	"textdomain": "4wp-health",
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"attributes": {},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}
